@@ -11,6 +11,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Architecture](Architecture)** — `omarchy-pomodoro` Bash CLI, systemd transient user timers, `Pomodoro.qml`, Waybar/Quattro integration, and Mermaid diagram
 - **[Usage and FAQ](Usage-and-FAQ)** — Mouse/keyboard controls, cycle durations, `~/.config/omarchy-pomodoro/config`, custom Waybar JSON, and uninstall steps
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — ShellCheck + systemd user timers, dual Waybar/Quickshell support, and automated install/rollback testing
+
 ## What Was Explored Here
 
 - Designing a single timer core (`omarchy-pomodoro` Bash CLI + `flock` locking + transient `systemd-run --user` timers) that powers both Waybar JSON polling and a native Qt6/QML Quickshell widget (`Pomodoro.qml`)
